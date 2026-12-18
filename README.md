@@ -4,13 +4,11 @@
 
 <div align="center" dir="rtl">
 
-<p><strong>لینک دمو:</strong> پس از انتشار اینجا قرار می‌گیرد.</p>
+<p><strong>نسخه آنلاین:</strong> <a href="https://rogitxtdff.github.io/Dashboard-Admin/">مشاهده دمو</a></p>
 
-<p><strong>تصویر صفحه:</strong> پس از آماده‌شدن اسکرین‌شات در این بخش قرار می‌گیرد.</p>
-
-<!-- برای قراردادن تصویر، خط نمونه را از حالت کامنت خارج و مسیر را به‌روز کن:
-<img src="./screenshots/dashboard.png" alt="پیش‌نمایش داشبورد مدیریت" width="100%" />
--->
+<a href="https://rogitxtdff.github.io/Dashboard-Admin/">
+  <img src="./public/images/Demo.png" alt="پیش‌نمایش داشبورد مدیریت" width="100%" />
+</a>
 
 </div>
 
