@@ -1,5 +1,6 @@
 import DynamicButton from "../../../Components/common/DynamicButton";
 import SectionTitle from "../../../Components/common/SectionTitle";
+import publicAsset from "../../../utility/publicAsset";
 
 function Lastusers({ users ,length}) {
   return (
@@ -13,7 +14,7 @@ function Lastusers({ users ,length}) {
           >
             <img
               className="h-12 w-12 rounded-full object-cover"
-              src="/images/profile-avatar.jpg"
+              src={publicAsset("images/profile-avatar.jpg")}
               alt={user.userName}
             />
             <div>

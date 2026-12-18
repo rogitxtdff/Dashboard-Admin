@@ -1,6 +1,7 @@
 import ChangeVisibilityItem from "../../LastProductsTable/components/ChangeVisibilityItem";
 import RemoveItem from "../../LastProductsTable/components/RemoveItem";
 import EditItem from "../../LastProductsTable/components/EditItem";
+import publicAsset from "../../../utility/publicAsset";
 
 function ProductGridCard({
   description,
@@ -34,7 +35,7 @@ function ProductGridCard({
       <div className="relative h-[170px] w-full overflow-hidden bg-gradient-to-br from-[#1d3849] to-[#18232e] sm:h-[190px]">
         <img
           className="absolute inset-0 block h-full w-full object-cover"
-          src="/images/product-img.png"
+          src={publicAsset("images/product-img.png")}
           alt={title}
         />
       </div>

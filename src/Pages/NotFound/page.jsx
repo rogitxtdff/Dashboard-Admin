@@ -42,7 +42,7 @@ export default function NotFound() {
         </p>
 
         <a
-          href="/"
+          href={import.meta.env.BASE_URL}
           className="mt-8 inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-emerald-500 px-6 py-3 text-sm font-bold text-[#07130c] transition hover:bg-emerald-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#121218]"
         >
           <svg

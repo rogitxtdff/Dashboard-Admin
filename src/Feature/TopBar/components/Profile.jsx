@@ -1,4 +1,5 @@
 import { IoMdNotifications } from "react-icons/io";
+import publicAsset from "../../../utility/publicAsset";
 
 function Profile() {
   return (
@@ -12,7 +13,7 @@ function Profile() {
       <span className="hidden h-9 w-px bg-(--border-light) sm:block"></span>
       <img
         className="h-10 w-10 rounded-full object-cover"
-        src="/images/profile.jpg"
+        src={publicAsset("images/profile.jpg")}
         alt="تصویر مدیر"
       />
       <div className="hidden sm:block">

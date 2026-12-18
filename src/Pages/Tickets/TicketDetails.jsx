@@ -1,6 +1,7 @@
 import { tickets } from "../../utility/tickets";
 import { Link, useParams } from "react-router";
 import { useState } from "react";
+import publicAsset from "../../utility/publicAsset";
 
 function TicketDetails() {
   const { ticketId } = useParams();
@@ -29,7 +30,7 @@ function TicketDetails() {
       id: `message-${Date.now()}`,
       senderName: "پشتیبانی پنل سبز",
       senderRole: "support",
-      senderAvatar: "/images/profile-avatar.jpg",
+      senderAvatar: publicAsset("images/profile-avatar.jpg"),
       text: messageText,
       sentAt: "همین الان",
     };

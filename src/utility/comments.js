@@ -1,5 +1,7 @@
-const PROFILE_IMAGE = "/images/profile-avatar.jpg";
-const PRODUCT_IMAGE = "/images/product-img.png";
+import publicAsset from "./publicAsset";
+
+const PROFILE_IMAGE = publicAsset("images/profile-avatar.jpg");
+const PRODUCT_IMAGE = publicAsset("images/product-img.png");
 
 const commentStatuses = [
   { value: "PENDING", label: "در انتظار بررسی", color: "orange" },

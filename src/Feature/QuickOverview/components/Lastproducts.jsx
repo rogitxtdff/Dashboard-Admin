@@ -1,5 +1,6 @@
 import DynamicButton from "../../../Components/common/DynamicButton";
 import SectionTitle from "../../../Components/common/SectionTitle";
+import publicAsset from "../../../utility/publicAsset";
 
 function LastProducts({products,length}) {
  
@@ -12,7 +13,7 @@ function LastProducts({products,length}) {
           <div key={product.id} className="flex items-center gap-4 rounded-md border border-[var(--border-light)] p-4">
             <img
               className="h-20 w-24 rounded-md object-cover"
-              src='/images/product-img.png'
+              src={publicAsset("images/product-img.png")}
               alt={product.title}
             />
             <div className="min-w-0 flex-1">

@@ -8,6 +8,7 @@ import RemoveItem from "../LastProductsTable/components/RemoveItem";
 import EditItem from "../LastProductsTable/components/EditItem";
 import { productTableHeader } from "../../utility/products";
 import Table from "../../Components/common/Table/Table";
+import publicAsset from "../../utility/publicAsset";
 
 function ProductsTableView({
   productsData,
@@ -56,7 +57,7 @@ function ProductsTableView({
             <TableCell>
               <img
                 className="w-[70px] h-[40px] rounded-md"
-                src="/images/product-img.png"
+                src={publicAsset("images/product-img.png")}
                 alt="item.image"
               />
             </TableCell>
