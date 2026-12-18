@@ -1,0 +1,120 @@
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("/vazirmatn/Vazirmatn-Thin.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("/vazirmatn/Vazirmatn-ExtraLight.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("/vazirmatn/Vazirmatn-Light.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("/vazirmatn/Vazirmatn-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("/vazirmatn/Vazirmatn-Medium.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("/vazirmatn/Vazirmatn-SemiBold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("/vazirmatn/Vazirmatn-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("/vazirmatn/Vazirmatn-ExtraBold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("/vazirmatn/Vazirmatn-Black.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+}
+
+body {
+  font-family: "Vazirmatn", sans-serif;
+}
+
+
+
+:root {
+  --bg-primary: #0d0d10;
+  --bg-secondary: #0f0f13;
+  --bg-card: #13131a;
+  --bg-hover: #16161c;
+  --bg-input: #16161c;
+  --border: #1e1e26;
+  --border-light: #2a2a32;
+  --accent: #00c27a;
+  --accent-bg: #0e2318;
+  --accent-border: #1a3a26;
+  --text-primary: #f0f0f0;
+  --text-secondary: #d0d0d0;
+  --text-muted: #888888;
+  --text-faint: #444444;
+  --stat-blue: #378add;
+  --stat-blue-bg: #0e1f38;
+  --stat-orange: #ef9f27;
+  --stat-orange-bg: #2a1a0e;
+  --stat-purple: #af99ec;
+  --stat-purple-bg: #1e1226;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Vazirmatn", sans-serif;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  background: var(--bg-primary);
+}
+
+html,
+#root {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100%;
+}
